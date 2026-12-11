@@ -1,5 +1,5 @@
 outs:
-- md5: 6a83a07face4d71b2abe288b6ab9d87a
-  size: 3552
+- md5: d58ff0f9053cf9e3e7cba4b0cc0c2b12
+  size: 3528
   hash: md5
   path: uk_energy_data.csv
